@@ -8,6 +8,7 @@ I build AI workflows and tools for nonprofits and public agencies, starting with
 
 | Project | What it does |
 |---|---|
+| [Inkra](https://github.com/2ndChanceAI/inkra-showcase) | My main product: consent-first case management and team calls, where AI stays off until everyone agrees. Source is private; overview and design decisions are public |
 | [scrybe-academy](https://github.com/2ndChanceAI/scrybe-academy) | Credit-building and coaching platform for nonprofits: Credit Journey, Dispute Helper, goals, coaching and grant reports |
 | [case-management-agent-skills](https://github.com/2ndChanceAI/case-management-agent-skills) | Claude skills for case managers: SOAP notes from dictation, assessment prefill and caseload audits |
 | [form-mirror](https://github.com/2ndChanceAI/form-mirror) | Chrome extension so intake data is entered once across two systems; runs entirely in the browser |
